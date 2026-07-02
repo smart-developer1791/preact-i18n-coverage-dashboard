@@ -1,0 +1,15 @@
+{
+  "nav": {
+    "dashboard": "Panel",
+    "billing": "Facturacion"
+  },
+  "actions": {
+    "save": "Guardar cambios",
+    "cancel": "Cancelar",
+    "export": "Exportar informe"
+  },
+  "billing": {
+    "title": "Facturas",
+    "overdue": "Vencida"
+  }
+}

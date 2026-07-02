@@ -1,0 +1,17 @@
+{
+  "nav": {
+    "dashboard": "Dashboard",
+    "billing": "Billing",
+    "settings": "Settings"
+  },
+  "actions": {
+    "save": "Save changes",
+    "cancel": "Cancel",
+    "export": "Export report"
+  },
+  "billing": {
+    "title": "Invoices",
+    "empty": "No invoices yet",
+    "overdue": "Overdue"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "nav": {
+    "dashboard": "Dashboard",
+    "billing": "Abrechnung",
+    "settings": "Einstellungen",
+    "legacy": "Alt"
+  },
+  "actions": {
+    "save": "Anderungen speichern",
+    "cancel": "Abbrechen"
+  },
+  "billing": {
+    "title": "Rechnungen",
+    "empty": "Noch keine Rechnungen"
+  }
+}
